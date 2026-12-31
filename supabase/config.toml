@@ -1,4 +1,7 @@
-project_id = "agrismart-ai"
+project_id = "sheild-ai"
 
-[functions.agriweather]
-verify_jwt = false
+[functions.sheild-ai]
+verify_jwt = true
+
+[functions.geo-proxy]
+verify_jwt = true
