@@ -1,0 +1,13 @@
+{
+  "projectId": "74054876",
+  "functions": {
+    "geo-proxy": {
+      "hasChanged": false,
+      "hash": "978bd4d041943070739edb1cc8e6762c45c84f7cae4b00838a175e58383c4e4b"
+    },
+    "sheild-ai": {
+      "hasChanged": false,
+      "hash": "ecdcc620e6e10c221f350cb1be5cab64b6be07b4f55f60ca0d13d065fe79f7b5"
+    }
+  }
+}
